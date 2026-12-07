@@ -11,8 +11,8 @@ Interactive Power BI dashboard analyzing 30-day hospital readmission among patie
 - Medication and insulin changes are associated with higher rates, likely reflecting illness severity. These are associations, not causes.
 
 ## Screenshots
-![Readmission risk](images/readmission-risk.png)
-![Key insights](images/key-insights.png)
+![Readmission risk](images/readmission_risk.png)
+![Key insights](images/key_insights.png)
 ![Overview](images/overview.png)
 ![Utilization](images/utilization.png)
 ![Data and methods](images/methods.png)
